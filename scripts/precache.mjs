@@ -37,7 +37,9 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url)
   if (event.request.method !== 'GET' || !url.href.startsWith(self.registration.scope)) return
   if (event.request.mode === 'navigate') {
-    event.respondWith(fetch(event.request).catch(() => caches.open(cacheKey).then(cache => cache.match('./index.html'))))
+    const path = './' + url.href.slice(self.registration.scope.length)
+    const fallback = urls.includes(path) ? path : './index.html'
+    event.respondWith(fetch(event.request).catch(() => caches.open(cacheKey).then(cache => cache.match(fallback))))
     return
   }
   const relative = './' + url.href.slice(self.registration.scope.length)

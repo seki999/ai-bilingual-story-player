@@ -18,49 +18,56 @@
       "title": "第01集：最后30天——一场不能失败的云端迁移",
       "hash": "df51db8f6bf0830d955c75588050ff05fcac7ca0de0a566d95e414a7896538b6",
       "scenes": 10,
-      "folder": "云端危机：30天跨云实战"
+      "folder": "云端危机：30天跨云实战",
+      "tutorial": "cloud-crisis-ep01.html"
     },
     {
       "slug": "cloud-crisis-episode-02",
       "title": "第02集：消失的依赖",
-      "hash": "3452f922be26b19975b00a7fac97128a319584a4467f5d07ba6b7e07d284eed6",
+      "hash": "1999d751efc263d7c14310300f6b37a593023bbc53eba9729817ada17291c06a",
       "scenes": 8,
-      "folder": "云端危机：30天跨云实战"
+      "folder": "云端危机：30天跨云实战",
+      "tutorial": "cloud-crisis-ep02.html"
     },
     {
       "slug": "cloud-crisis-episode-03",
       "title": "第03集：不停机升级",
-      "hash": "06acbab12eb5d1c7ad793f43efc69120e5f2f0207006ac78e841598a8821e18a",
+      "hash": "d0ffdb9f69737f0c71c653029ac71c23acf1f86768daae79d4fc472771f93197",
       "scenes": 8,
-      "folder": "云端危机：30天跨云实战"
+      "folder": "云端危机：30天跨云实战",
+      "tutorial": "cloud-crisis-ep03.html"
     },
     {
       "slug": "cloud-crisis-episode-04",
       "title": "第04集：找不到的服务",
-      "hash": "f9797cdd64bd769ed0def54f0c7e569b27986ce4307e184dc61ad67057dc6654",
+      "hash": "28fec6714f3b3298869b4fe4e70f50b6aa123e35212b8a604ee84c814b77247a",
       "scenes": 8,
-      "folder": "云端危机：30天跨云实战"
+      "folder": "云端危机：30天跨云实战",
+      "tutorial": "cloud-crisis-ep04.html"
     },
     {
       "slug": "cloud-crisis-episode-05",
       "title": "第05集：守卫入口——HTTPS背后的秘密",
-      "hash": "e68ddb7e67130fcda4b4ed0c36eb468d102c01623cb298a655858ce0b6d65bdd",
+      "hash": "5769245dc894836d1366a844f25c7860322fc1b9694e23c59bd376938d912444",
       "scenes": 8,
-      "folder": "云端危机：30天跨云实战"
+      "folder": "云端危机：30天跨云实战",
+      "tutorial": "cloud-crisis-ep05.html"
     },
     {
       "slug": "cloud-crisis-episode-06",
       "title": "第06集：藏在镜像里的秘密",
-      "hash": "d41ab4d3e367ac11cf022f0b1585a9b7d0ceab0d363448d881639521a3afa9aa",
+      "hash": "2f0facc4bc84055e311f4382db65e04a9d0f676ed078f5ab863efba0041cca49",
       "scenes": 8,
-      "folder": "云端危机：30天跨云实战"
+      "folder": "云端危机：30天跨云实战",
+      "tutorial": "cloud-crisis-ep06.html"
     },
     {
       "slug": "cloud-crisis-episode-07",
       "title": "第07集：争夺资源——看不见的容量战争",
       "hash": "08469be7f7fbaeb182a15addc3da7d1a72b3314eeaed3ebb8eeac73cfe682a30",
       "scenes": 8,
-      "folder": "云端危机：30天跨云实战"
+      "folder": "云端危机：30天跨云实战",
+      "tutorial": "cloud-crisis-ep07.html"
     },
     {
       "slug": "kubernetes-in-eight-scenes",

@@ -794,7 +794,22 @@ export function App() {
                       <small>{story.scenes} 个镜头</small>
                     </span>
                   </button>
-                  {moveControl}
+                  {story.tutorial ? (
+                    <div className="actions">
+                      <a
+                        className="button"
+                        href={`${import.meta.env.BASE_URL}tutorials/${story.tutorial}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`打开「${story.title}」HTML 教程`}
+                      >
+                        <BookOpen size={16} aria-hidden="true" /> 打开 HTML
+                      </a>
+                      {moveControl}
+                    </div>
+                  ) : (
+                    moveControl
+                  )}
                 </div>
               )}
             />

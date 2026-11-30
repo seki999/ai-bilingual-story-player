@@ -7,6 +7,7 @@ export type PublishedStory = {
   hash: string;
   scenes: number;
   folder?: string;
+  tutorial?: string;
 };
 
 export const publishedSlug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
@@ -26,7 +27,10 @@ export function isPublishedStory(value: unknown): value is PublishedStory {
     Number.isInteger(story.scenes) &&
     story.scenes > 0 &&
     (story.folder === undefined ||
-      (typeof story.folder === "string" && story.folder.trim().length > 0))
+      (typeof story.folder === "string" && story.folder.trim().length > 0)) &&
+    (story.tutorial === undefined ||
+      (typeof story.tutorial === "string" &&
+        /^[a-z0-9]+(?:-[a-z0-9]+)*\.html$/.test(story.tutorial)))
   );
 }
 
