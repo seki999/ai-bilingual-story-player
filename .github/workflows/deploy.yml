@@ -28,6 +28,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
+          retention-days: 1
           path: dist
   deploy:
     needs: build
